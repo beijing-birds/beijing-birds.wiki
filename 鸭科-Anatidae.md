@@ -1,5 +1,5 @@
 [鸿雁 Swan Goose _Anser cygnoides_](https://github.com/beijing-birds/beijing-birds/wiki/%E9%B8%BF%E9%9B%81-Anser-cygnoides)
-豆雁 Taiga Bean Goose _Anser fabalis_  
+豆雁 Taiga Bean Goose _Anser fabalis_    
 短嘴豆雁 Tundra Bean Goose _Anser serrirostris_  
 白额雁 Greater White-fronted Goose _Anser albifrons_  
 小白额雁 Lesser White-fronted Goose _Anser erythropus_  
