@@ -1,1 +1,1 @@
-雉科 Phasianidae  
+[雉科 Phasianidae](https://github.com/beijing-birds/beijing-birds/wiki/%E9%9B%89%E7%A7%91-Phasianidae)  
