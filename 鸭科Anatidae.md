@@ -1,1 +1,1 @@
-鸿雁 _Anser cygnoides_  
+[鸿雁 _Anser cygnoides_](https://github.com/beijing-birds/beijing-birds/wiki/%E9%B8%BF%E9%9B%81-Anser-cygnoides)
