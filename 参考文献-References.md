@@ -5,9 +5,9 @@
 	1877.	Les Oiseaux de la Chine. 2 volumes.
 # Hemmingsen, A.
 1951. 	Observations on birds in north eastern China. I. Spolia Zoologica Musei Hauniensis 11: 1-227.
-# # Hemmingsen, A. & Guildal, J.
+# Hemmingsen, A. & Guildal, J.
 1968.	Observations  on birds in north eastern China. II. Spolia Zoologica Musei Hauniensis 28: 1-326.
-# # Möllendorff., O. F. von.
+# Möllendorff., O. F. von.
 1877.	The Vertebrata of the Province of Chihli, with Notes on Chinese Zoological Nomenclature. Journal of the North China Branch of the Royal Asiatic Society n.s., 11: 41-111.
 # Shaw, T. (寿振黄)
 1936.	河北鸟类志. The birds of Hopei Province. Zoologia Sinica, Series B. The vertebrates of China. 15: xxxiii, 1-974, 2 volumes. Fan Memorial Institute of  Biology, Peking, China.
