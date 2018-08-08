@@ -1,4 +1,6 @@
 鸿雁 Swan Goose _Anser cygnoides_ 
+# 亚种分化 
+无 
 # 等级
 A
 # 居留型
